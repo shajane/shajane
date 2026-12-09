@@ -59,13 +59,3 @@ I enjoy building responsive websites and full-stack web applications from scratc
 
 </div>
 
----
-
-## 🎮 Beyond Code
-
-<div align="center">
-
-![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)
-![Xbox](https://img.shields.io/badge/Xbox-107C10?style=for-the-badge&logo=xbox&logoColor=white)
-
-</div>
