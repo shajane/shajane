@@ -1,5 +1,3 @@
-# myotherid
-
 <div align="center">
 
 # Hi there, I'm Shajane 👋
