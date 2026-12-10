@@ -23,7 +23,7 @@ I enjoy building responsive websites and full-stack web applications from scratc
 - 🚀 **Always learning:** Deeper full-stack architectures, modern web technologies, and AI-powered tools
 - 🎨 **Creative side:** Layout Artist & graphic designer focused on clean UI/UX and pubmats
 - 🎓 **Campus leadership:** Class Mayor & Student Organization Officer
-- ⚡ **Fun fact:** Off the keyboard, you'll find me playing *Minecraft*, *The Witcher 3*, or playing pretty much any sport!
+- ⚡ **Fun fact:** Off the keyboard, you'll find me playing any type of video games, or playing pretty much any sport!
 
 ---
 
